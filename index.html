@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Covelo Bicycles</title>
+    <meta name="description" content="Premium Covelo Bicycles - Find your perfect ride today.">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">
+            <ion-icon name="bicycle-outline"></ion-icon>
+            Covelo
+        </div>
+        <ul class="nav-links">
+            <li><a href="#" class="nav-item active" data-target="home-section">Home</a></li>
+            <li class="dropdown-container">
+                <a href="#" class="nav-item has-dropdown" data-target="blog-section">Blog <ion-icon name="chevron-down-outline"></ion-icon></a>
+                <ul class="dropdown-menu" id="blog-dropdown">
+                    <li><a href="#" data-blog-target="customer-reviews">Customer Reviews</a></li>
+                    <li><a href="#" data-blog-target="video-reviews">Video Reviews</a></li>
+                    <li><a href="#" data-blog-target="ratings">Ratings</a></li>
+                </ul>
+            </li>
+            <li><a href="#" class="nav-item" data-target="shop-section">Shop</a></li>
+            <li><a href="#" class="nav-item" data-target="faq-section">FAQ</a></li>
+            <li><a href="#" class="nav-item" data-target="members-section">Members</a></li>
+            <li><a href="#" class="nav-item" data-target="login-section">Login/Signup</a></li>
+            <li><a href="#" class="nav-item" data-target="account-section">My Account</a></li>
+        </ul>
+        <div class="hamburger">
+            <ion-icon name="menu-outline"></ion-icon>
+        </div>
+    </nav>
+    <main class="content-wrapper">
+        <section id="home-section" class="page-section active bg-royal">
+            <div class="hero-content">
+                <h1 class="hero-title">Experience the Ride of Royalty</h1>
+                <p class="hero-subtitle">Premium bicycles engineered for perfection. Explore top brands and find your unmatched ride.</p>
+                <button class="cta-button" onclick="document.querySelector('[data-target=\'shop-section\']').click()">Explore Shop</button>
+            </div>
+            <div class="brands-marquee">
+                <div class="brands-track">
+                    <span>Trek</span><span>Specialized</span><span>Giant</span><span>Cannondale</span><span>Santa Cruz</span><span>Yeti</span><span>Cervelo</span>
+                </div>
+            </div>
+            <div class="featured-cycles">
+                <div class="cycle-card glassmorphism">
+                    <img src="https://images.unsplash.com/photo-1532298229144-0ec0c57515c7?w=500&q=80" alt="Mountain Bike">
+                    <h3>Peak Conqueror</h3>
+                    <p>Santa Cruz</p>
+                </div>
+                <div class="cycle-card glassmorphism">
+                    <img src="https://images.unsplash.com/photo-1485965120184-e220f721d03e?w=500&q=80" alt="Road Bike">
+                    <h3>Aero Phantom</h3>
+                    <p>Cervelo</p>
+                </div>
+                <div class="cycle-card glassmorphism">
+                    <img src="https://images.unsplash.com/photo-1576435728678-68d0fbf94e91?w=500&q=80" alt="Hybrid Bike">
+                    <h3>City Cruiser</h3>
+                    <p>Trek</p>
+                </div>
+            </div>
+        </section>
+        <section id="blog-section" class="page-section">
+            <div class="section-header">
+                <h2>Covelo Blog</h2>
+                <p>Real stories, detailed reviews, and honest ratings from our community.</p>
+            </div>
+            <div class="blog-content-area" id="customer-reviews">
+                <h3>Customer Reviews</h3>
+                <div class="review-grid">
+                    <div class="review-card">
+                        <div class="stars">★★★★★</div>
+                        <p>"The Aero Phantom is an absolute beast on the road. Best investment I've made!"</p>
+                        <span class="author">- Harsha</span>
+                    </div>
+                    <div class="review-card">
+                        <div class="stars">★★★★☆</div>
+                        <p>"Customer service at Covelo is unmatched. They helped me find the perfect mountain bike."</p>
+                        <span class="author">- Sarah Smith</span>
+                    </div>
+                </div>
+            </div>
+            <div class="blog-content-area" id="video-reviews" style="display:none;">
+                <h3>Video Reviews</h3>
+                <div class="video-grid">
+                    <div class="video-card">
+                        <div class="video-container">
+                            <video controls poster="https://images.unsplash.com/photo-1576435728678-68d0fbf94e91?w=500&q=80">
+                                <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+                                Your browser does not support the video tag.
+                            </video>
+                        </div>
+                        <h4>Trek City Cruiser Deep Dive</h4>
+                    </div>
+                    <div class="video-card">
+                        <div class="video-container">
+                            <video controls poster="https://images.unsplash.com/photo-1532298229144-0ec0c57515c7?w=500&q=80">
+                                <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+                                Your browser does not support the video tag.
+                            </video>
+                        </div>
+                        <h4>Top 5 Mountain Bikes 2026</h4>
+                    </div>
+                </div>
+            </div>
+            <div class="blog-content-area" id="ratings" style="display:none;">
+                <h3>Overall Ratings</h3>
+                <div class="rating-summary">
+                    <div class="big-rating">
+                        <h1>4.8</h1>
+                        <div class="stars big">★★★★★</div>
+                        <p>Based on 2,450 reviews</p>
+                    </div>
+                    <ul class="rating-bars">
+                        <li>5 stars <div class="bar"><div class="fill" style="width: 85%"></div></div></li>
+                        <li>4 stars <div class="bar"><div class="fill" style="width: 10%"></div></div></li>
+                        <li>3 stars <div class="bar"><div class="fill" style="width: 3%"></div></div></li>
+                        <li>2 stars <div class="bar"><div class="fill" style="width: 1%"></div></div></li>
+                        <li>1 star  <div class="bar"><div class="fill" style="width: 1%"></div></div></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        <section id="shop-section" class="page-section">
+            <div class="section-header">
+                <h2>Explore the Shop</h2>
+                <p>Find the perfect bicycle tailored for your lifestyle.</p>
+            </div>
+            <div class="shop-grid">
+                <div class="shop-item">
+                    <div class="item-img"><img src="https://images.unsplash.com/photo-1532298229144-0ec0c57515c7?w=500&q=80" alt="Bike"></div>
+                    <div class="item-details">
+                        <span class="item-brand">Santa Cruz</span>
+                        <h3>Peak Conqueror Mountain</h3>
+                        <div class="item-meta"><span class="price">₹2,80,000</span><span class="item-rating">★★★★★ (120)</span></div>
+                        <button class="add-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="shop-item">
+                    <div class="item-img"><img src="https://images.unsplash.com/photo-1485965120184-e220f721d03e?w=500&q=80" alt="Bike"></div>
+                    <div class="item-details">
+                        <span class="item-brand">Cervelo</span>
+                        <h3>Aero Phantom Road</h3>
+                        <div class="item-meta"><span class="price">₹3,50,000</span><span class="item-rating">★★★★☆ (89)</span></div>
+                        <button class="add-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="shop-item">
+                    <div class="item-img"><img src="https://images.unsplash.com/photo-1576435728678-68d0fbf94e91?w=500&q=80" alt="Bike"></div>
+                    <div class="item-details">
+                        <span class="item-brand">Trek</span>
+                        <h3>City Cruiser Hybrid</h3>
+                        <div class="item-meta"><span class="price">₹75,000</span><span class="item-rating">★★★★★ (340)</span></div>
+                        <button class="add-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+                 <div class="shop-item">
+                    <div class="item-img"><img src="https://images.unsplash.com/photo-1544186532-6bf6201b1de0?w=500&q=80" alt="Bike"></div>
+                    <div class="item-details">
+                        <span class="item-brand">Giant</span>
+                        <h3>Explore E+ Electric</h3>
+                        <div class="item-meta"><span class="price">₹2,40,000</span><span class="item-rating">★★★★★ (215)</span></div>
+                        <button class="add-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="faq-section" class="page-section">
+            <div class="section-header">
+                <h2>Frequently Asked Questions</h2>
+            </div>
+            <div class="faq-accordion">
+                <div class="faq-item">
+                    <button class="faq-question">What is the warranty on Covelo bicycles? <ion-icon name="add-outline"></ion-icon></button>
+                    <div class="faq-answer">
+                        <p>All frames come with a lifetime warranty. Components have a 2-year manufacturer warranty.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">Do you offer free shipping? <ion-icon name="add-outline"></ion-icon></button>
+                    <div class="faq-answer">
+                        <p>Yes! We offer free shipping on all orders over $500 within the continental US.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">Can I return my bicycle if I don't like it? <ion-icon name="add-outline"></ion-icon></button>
+                    <div class="faq-answer">
+                        <p>We offer a 30-day ride guarantee. If you are not satisfied, invoke a return for a full refund minus return shipping costs.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Login / Signup Section -->
+        <section id="login-section" class="page-section">
+            <div class="login-container">
+                <div class="login-card" id="login-card-container">
+                    <h2>Welcome Back</h2>
+                    <p>Enter your details to access your account.</p>
+                    <form class="login-form" id="main-login-form">
+                        <div class="auth-buttons">
+                            <button type="button" class="social-btn google-btn">
+                                <ion-icon name="logo-google"></ion-icon> Continue with Google
+                            </button>
+                            <div class="divider"><span>OR</span></div>
+                            <button type="button" class="social-btn phone-btn">
+                                <ion-icon name="call-outline"></ion-icon> Continue with Phone Number
+                            </button>
+                        </div>
+                        <div class="form-group mt-20">
+                            <label>Email Address</label>
+                            <input type="email" placeholder="you@example.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Password</label>
+                            <input type="password" placeholder="••••••••" required>
+                        </div>
+                        <button class="submit-btn" type="submit">Log In</button>
+                    </form>
+                    <p class="signup-link">Don't have an account? <a href="#" id="show-signup">Sign up</a></p>
+                </div>
+                
+                <div class="login-card" id="signup-card-container" style="display: none;">
+                    <h2>Create Account</h2>
+                    <p>Join Covelo and start your journey.</p>
+                    <form class="login-form" id="main-signup-form">
+                        <div class="auth-buttons">
+                            <button type="button" class="social-btn google-btn">
+                                <ion-icon name="logo-google"></ion-icon> Sign up with Google
+                            </button>
+                        </div>
+                        <div class="divider"><span>OR</span></div>
+                        <div class="form-group mt-20">
+                            <label>Full Name</label>
+                            <input type="text" placeholder="John Doe" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Email Address</label>
+                            <input type="email" placeholder="you@example.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Password</label>
+                            <input type="password" placeholder="••••••••" required>
+                        </div>
+                        <button class="submit-btn" type="submit">Sign Up</button>
+                    </form>
+                    <p class="signup-link">Already have an account? <a href="#" id="show-login">Log in</a></p>
+                </div>
+            </div>
+        </section>
+        <section id="members-section" class="page-section">
+            <div class="section-header">
+                <h2>Covelo Members Club</h2>
+                <p>Exclusive access to premium rides, gear, and community events.</p>
+            </div>
+            <div class="members-grid">
+                <div class="member-card glassmorphism">
+                    <ion-icon name="diamond-outline" style="font-size: 3rem; color: var(--accent);"></ion-icon>
+                    <h3>Early Access</h3>
+                    <p>Get first dibs on limited edition cycle releases and collaborations.</p>
+                </div>
+                <div class="member-card glassmorphism">
+                    <ion-icon name="ticket-outline" style="font-size: 3rem; color: var(--accent);"></ion-icon>
+                    <h3>VIP Events</h3>
+                    <p>Invitations to exclusive test rides, track days, and cycling tours.</p>
+                </div>
+                <div class="member-card glassmorphism">
+                    <ion-icon name="pricetag-outline" style="font-size: 3rem; color: var(--accent);"></ion-icon>
+                    <h3>Member Discounts</h3>
+                    <p>Enjoy flat 10% off on all accessories, gear, and maintenance services.</p>
+                </div>
+            </div>
+            <div style="text-align: center; margin-top: 40px;">
+                <button class="cta-button">Join the Club Today</button>
+            </div>
+        </section>
+
+        <section id="account-section" class="page-section">
+            <div class="section-header">
+                <h2>My Dashboard</h2>
+                <p>Manage your orders, profile, and settings.</p>
+            </div>
+            <div class="account-dashboard">
+                <div class="account-sidebar">
+                    <div class="user-profile-summary">
+                        <div class="user-avatar"><ion-icon name="person-circle-outline"></ion-icon></div>
+                        <h3>John Doe</h3>
+                        <p>Member since 2026</p>
+                    </div>
+                    <ul class="account-nav">
+                        <li class="active"><ion-icon name="cube-outline"></ion-icon> Orders</li>
+                        <li><ion-icon name="heart-outline"></ion-icon> Wishlist</li>
+                        <li><ion-icon name="settings-outline"></ion-icon> Settings</li>
+                        <li><ion-icon name="log-out-outline"></ion-icon> Log Out</li>
+                    </ul>
+                </div>
+                <div class="account-content">
+                    <h3>Recent Orders</h3>
+                    <div class="order-item">
+                        <div class="order-info">
+                            <h4>Order #ORD-2401-BK</h4>
+                            <p>Placed on March 12, 2026</p>
+                            <span class="status delivered">Delivered</span>
+                        </div>
+                        <div class="order-details">
+                            <p><strong>Item:</strong> City Cruiser Hybrid</p>
+                            <p><strong>Total:</strong> ₹75,000</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        </section>
+
+        <!-- AI Chatbot Feature -->
+        <div class="chatbot-container" id="chatbot-container">
+            <button class="chatbot-trigger" id="chatbot-trigger">
+                <ion-icon name="chatbubbles-outline"></ion-icon>
+            </button>
+            <div class="chatbot-window" id="chatbot-window" style="display: none;">
+                <div class="chatbot-header">
+                    <ion-icon name="hardware-chip-outline" style="font-size: 1.5rem;"></ion-icon>
+                    <h3>Covelo AI Assistant</h3>
+                    <button id="chatbot-close"><ion-icon name="close-outline"></ion-icon></button>
+                </div>
+                <div class="chatbot-messages" id="chatbot-messages">
+                    <div class="message ai-message">
+                        Hello! I'm your Covelo AI Assistant. How can I help you find the perfect ride today?
+                    </div>
+                </div>
+                <div class="chatbot-input">
+                    <input type="text" id="chatbot-input-field" placeholder="Ask me anything...">
+                    <button id="chatbot-send"><ion-icon name="send-outline"></ion-icon></button>
+                </div>
+            </div>
+        </div>
+
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
